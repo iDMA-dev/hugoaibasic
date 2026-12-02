@@ -1,4 +1,4 @@
-# Hugo AI Basic v1.0.1 - Hướng Dẫn Cài Đặt & Sử Dụng Từng Bước (Step-by-Step Guide)
+# Hugo AI Basic v6.4.1 - Hướng Dẫn Cài Đặt & Sử Dụng Từng Bước (Step-by-Step Guide)
 > **Bản quyền / Tác giả:** DEV by Hugo (telegram: @Hugo997911)  
 > **Chuyên mục:** AI AIM, Auto Recoil & Hỗ Trợ PUBG Tiện Lợi Không Cần Thiết Bị USB (PC HWID & MouseEvent Edition)
 
@@ -10,7 +10,7 @@
    - **Không cần thiết bị phần cứng rời:** Phiên bản **Hugo AI Basic** hoạt động 100% qua giao thức chuột chuẩn Windows (**MouseEvent**) và định danh phần cứng máy tính (**PC HWID**), mở lên kích hoạt Key là dùng ngay.
    - **Zero Dependency:** Đã đóng gói sẵn toàn bộ thư viện `.NET 8` và lõi AI / Vision, **0% can thiệp bộ nhớ game**.
 2. **Giải nén phần mềm:**
-   - Tải gói **`HugoAIBasic_v1.0.1.zip`** và giải nén ra một thư mục riêng (ví dụ: `Desktop\HugoAIBasic`). **Không chạy trực tiếp bên trong file nén `.zip`.**
+   - Tải gói **`HugoAIBasic_v6.4.1.zip`** và giải nén ra một thư mục riêng (ví dụ: `Desktop\HugoAIBasic`). **Không chạy trực tiếp bên trong file nén `.zip`.**
 
 ---
 
