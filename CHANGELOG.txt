@@ -1,15 +1,18 @@
 ﻿--------------------------------------------------------------------------------
  HUGO AI BASIC - NHẬT KÝ CẬP NHẬT (CHANGELOG)
- Phiên bản: v6.4.1
+ Phiên bản: v6.4.2
  DEV by Hugo (telegram: @Hugo997911)
 --------------------------------------------------------------------------------
 
-## [v6.4.1] - 2026-12-02
-### 1. Đồng Bộ Phiên Bản All-In `v6.4.1`, Khởi Động Siêu Nhanh & Bổ Sung Tab `Upgrade VIP`
-- **Khởi động tức thì & vá triệt để lỗi timeout mạng:** Đưa cụm máy chủ `hugoai.idma.dev` lên ưu tiên số 1, chuyển kiểm tra bản quyền sang luồng nền để mở app ngay lập tức và loại bỏ hoàn toàn lỗi chờ kết nối trong log.
-- **Giao diện Recoil Engine tinh gọn & sửa lỗi chớp cảnh báo độ phân giải:** Không còn nhấp nháy cảnh báo sai trên màn hình `1920x1080` khi vừa mở app, nút **`+ BASIC KEY`** hiển thị trọn vẹn, sạch sẽ.
-- **Bổ sung mục `Upgrade VIP` trực quan:** So sánh chi tiết giữa **Hugo AI Basic (Phần mềm)** và **Hugo AI Suite + Thiết bị Hugo USB (Phần cứng độc lập)** kèm nút sao chép nhanh mẫu tư vấn có sẵn `PC HWID`.
-- **Hợp nhất Tâm Ảo Thông Minh (Virtual Crosshair):** Đầy đủ 6 kiểu tâm FPS, tự ẩn tức thì (`0ms`) khi mở Balo, đang nhắm (`HOLD / CLICK`) hoặc đang bắn, ẩn hoàn toàn trên OBS.
+## [v6.4.2] - 2026-12-02
+### 1. Tối Ưu Toàn Diện FPS, CPU, RAM & Mượt Game Tuyệt Đối (Zero Stutter)
+- **Khôi phục toàn vẹn hiệu năng GPU & Direct Flip (MPO) trong game:** Dừng hoàn toàn hiệu ứng xoay nền WPF ngay khi app khởi động xong (loại bỏ tiêu thụ 60Hz GPU chạy ngầm) và thu gọn cửa sổ vòng FOV đúng theo kích thước thực thay vì phủ toàn màn hình, giúp FPS PUBG ổn định và mượt hơn rõ rệt.
+- **Tối ưu CPU & RAM cho cả AI Aim lẫn Recoil Engine:**
+  - Chuyển bộ định thời ghim tâm sang **Win32 High-Resolution Waitable Timer** (`0%` CPU spin), tắt OpenCL ảo & giới hạn 1 luồng OpenCV (giải phóng ngay `100 - 250 MB` RAM/VRAM và chống giật cục khi quét Balo/tư thế).
+  - Vá rò rỉ DXGI COM, hạ tải vòng lặp nền khi không giữ phím Aim, giảm cập nhật lớp phủ (`<= 30Hz`), nâng cấp trình quét nhẹ `CreateToolhelp32Snapshot` và tối ưu trực tiếp lệnh `MouseEvent` không cấp phát bộ nhớ thừa.
+### 2. Nâng Cấp Bảo Mật Bản Quyền PC HWID & Vá Cập Nhật Tự Động
+- **Sửa triệt để trình Cập Nhật Tự Động (Auto-Update) & Tập tin `.bat`:** Khắc phục lỗi nối chuỗi PowerShell khi nâng cấp tự động, bổ sung xác minh **SHA-256 + Thumbprint** chứng thư số ghim cứng qua HTTPS chuẩn (bỏ `curl -k`) và chống path traversal/symlink.
+- **Siết chặt bảo vệ Fail-Closed cho Bản Quyền Online `HGBASIC-*`:** Kiểm tra nghiêm ngặt nhãn phiên bản `BASIC`, đọc bộ nhớ đệm `device_proof` trực tiếp trên RAM giảm truy xuất ổ cứng, chống bypass phiên làm việc và giới hạn danh sách máy chủ xác thực HTTPS chính thức.
 
 --------------------------------------------------------------------------------
  DEV by Hugo (telegram: @Hugo997911)
