@@ -1,15 +1,15 @@
 ﻿--------------------------------------------------------------------------------
  HUGO AI BASIC - NHẬT KÝ CẬP NHẬT (CHANGELOG)
- Phiên bản: v1.0.1
+ Phiên bản: v6.4.1
  DEV by Hugo (telegram: @Hugo997911)
 --------------------------------------------------------------------------------
 
-## [v1.0.1] - 2026-12-02 - Tăng Cường Bảo Mật Cập Nhật Tự Động, IPC Hai Chiều & Tối Ưu Hiệu Năng FPS/CPU
-1. **Bảo mật Cập Nhật Tự Động 5 Lớp & Tự Mở Lại Nâng Quyền (`UpdateManager.cs`, `MainWindow.xaml.cs`):** Giữ trọn vẹn chữ ký phát hành RSA và `ManifestAssetUrl` qua mọi điểm clone UI tự nguyện/bắt buộc, phân tách rõ mã thoát lỗi mở lại tiến trình (`exit 3` / `exit 5`), chỉ dọn tệp tạm do lượt cập nhật tạo và tự động mở lại `HugoAIBasic.exe` ở quyền Administrator (`TokenElevation=1`).
-2. **Xác thực Named Pipe IPC Hai Chiều & Cô Lập Tiến Trình Worker (`RecoilEngineManager.cs`, `recoil_worker_daemon.py`):** Bắt tay mật mã hai chiều với `HugoBasicCore.exe` (`--onefile`), đóng sạch pipe handle trước khi tái khởi tạo và giới hạn dọn dẹp đúng cây tiến trình thuộc bản cài hiện tại.
-3. **Bảo vệ Định Danh Thiết Bị Nguyên Tử & Cổng Build Bảo Mật (`HardwareAuthManager.cs`, `utils.py`, `build_and_package.py`):** Ghi nguyên tử `device_proof.dpapi` ở cả C# và Python, bắt buộc Obfuscar thành công trong luồng build release và loại bỏ mật khẩu PFX khỏi mã nguồn/tham số dòng lệnh.
-4. **Sửa lỗi `Alt + Tab` kích hoạt nhầm quét Balo & Luồng nhận diện tư thế Persistent (`recoil_worker_daemon.py`, `vision.py`):** Bổ sung `VK_TAB` vào danh sách loại trừ khi giữ phím `Alt`, bỏ qua nạp lại ~75 ảnh mẫu PNG khi giữ nguyên độ phân giải và tái sử dụng luồng `HugoStanceScanner` duy nhất.
-5. **Khử xung `mouse_event(0, 0)`, Deep-Idle `0% CPU` & Bộ nhớ đệm UI (`MouseManager.cs`, `AIManager.cs`, `CaptureManager.cs`):** Bỏ qua lệnh chuột `(0, 0)` ở vùng tâm khóa, nghỉ sâu `25ms` khi tắt AI Aim/Overlay, lưu đệm mã phím `ToggleAppUiKey` và cập nhật HUD bất đồng bộ không gây trễ khung hình.
+## [v6.4.1] - 2026-12-02
+### 1. Đồng Bộ Phiên Bản All-In `v6.4.1`, Khởi Động Siêu Nhanh & Bổ Sung Tab `Upgrade VIP`
+- **Khởi động tức thì & vá triệt để lỗi timeout mạng:** Đưa cụm máy chủ `hugoai.idma.dev` lên ưu tiên số 1, chuyển kiểm tra bản quyền sang luồng nền để mở app ngay lập tức và loại bỏ hoàn toàn lỗi chờ kết nối trong log.
+- **Giao diện Recoil Engine tinh gọn & sửa lỗi chớp cảnh báo độ phân giải:** Không còn nhấp nháy cảnh báo sai trên màn hình `1920x1080` khi vừa mở app, nút **`+ BASIC KEY`** hiển thị trọn vẹn, sạch sẽ.
+- **Bổ sung mục `Upgrade VIP` trực quan:** So sánh chi tiết giữa **Hugo AI Basic (Phần mềm)** và **Hugo AI Suite + Thiết bị Hugo USB (Phần cứng độc lập)** kèm nút sao chép nhanh mẫu tư vấn có sẵn `PC HWID`.
+- **Hợp nhất Tâm Ảo Thông Minh (Virtual Crosshair):** Đầy đủ 6 kiểu tâm FPS, tự ẩn tức thì (`0ms`) khi mở Balo, đang nhắm (`HOLD / CLICK`) hoặc đang bắn, ẩn hoàn toàn trên OBS.
 
 --------------------------------------------------------------------------------
  DEV by Hugo (telegram: @Hugo997911)
