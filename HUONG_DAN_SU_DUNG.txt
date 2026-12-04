@@ -22,10 +22,10 @@ BƯỚC 3: MỞ PHẦN MỀM (HugoAIBasic.exe) & QUY TẮC BẢN QUYỀN HUGO BA
      + Key không cộng dồn (nhập Key mới sẽ ghi đè sang thời hạn của Key mới từ hôm nay).
      + Key Dùng Thử (Trial): Mỗi máy tính chỉ được kích hoạt dùng thử 01 lần duy nhất.
 
-BƯỚC 4: MỞ GAME PUBG & CÀI ĐẶT CHUẨN TRONG GAME (BẮT BUỘC)
+BƯỚC 4: MỞ GAME & CÀI ĐẶT CHUẨN TRONG GAME (BẮT BUỘC)
    - Ngôn ngữ Game (Language): Chuyển sang TIẾNG ANH (ENGLISH).
    - Display Mode: Borderless hoặc Windowed (Tuyệt đối không dùng Fullscreen).
-   - Thông số Chuột chuẩn trong PUBG (Settings -> Controls -> Main):
+   - Thông số Chuột chuẩn trong game (Settings -> Controls -> Main):
      + Invert Mouse: Disable
      + General Sensitivity: 30
      + Vertical Sensitivity Multiplier: 1 (hoặc 1.0)
@@ -60,7 +60,7 @@ BƯỚC 7: TỐI ƯU GPU (DIRECTML / NVIDIA CUDA) & NVIDIA APP
    - Card AMD Radeon / Intel Arc / GTX 10-series: dùng DirectML (mặc định).
    - Card NVIDIA GTX 1660S / RTX 20-30-40-50 series: khuyên cài NVIDIA CUDA Boost trên App.
    - Trong NVIDIA App -> Graphics -> Program Settings & Windows Display -> Graphics:
-     Thêm HugoAIBasic.exe và TslGame.exe -> chọn Prefer Maximum Performance / High Performance.
+     Thêm HugoAIBasic.exe và file chạy chính của game -> chọn Prefer Maximum Performance / High Performance.
 
 --------------------------------------------------------------------------------
  DEV by Hugo (telegram: @Hugo997911)
