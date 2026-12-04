@@ -1,11 +1,11 @@
 ﻿--------------------------------------------------------------------------------
- HUGO AI BASIC v6.4.4 - HƯỚNG DẪN CÀI ĐẶT & SỬ DỤNG NHANH (PC HWID EDITION)
+ HUGO AI BASIC v6.4.5 - HƯỚNG DẪN CÀI ĐẶT & SỬ DỤNG NHANH (PC HWID EDITION)
  DEV by Hugo (telegram: @Hugo997911)
 --------------------------------------------------------------------------------
 
 BƯỚC 1: TẢI VỀ & GIẢI NÉN (KHÔNG CẦN CẮM THIẾT BỊ USB)
    - Hệ điều hành: Windows 10 / Windows 11 (64-bit), có kết nối Internet.
-   - Giải nén file HugoAIBasic_v6.4.4.zip ra thư mục riêng (ví dụ Desktop\HugoAIBasic).
+   - Giải nén file HugoAIBasic_v6.4.5.zip ra thư mục riêng (ví dụ Desktop\HugoAIBasic).
    - Bản Basic điều khiển chuột 100% qua giao thức MouseEvent & mã máy PC HWID, không cần USB.
 
 BƯỚC 2: CHẠY CẤP QUYỀN WINDOWS DEFENDER (1 LẦN ĐẦU TIÊN)
