@@ -1,6 +1,6 @@
 # Hugo AI Basic v6.4.4 - Hướng Dẫn Cài Đặt & Sử Dụng Từng Bước (Step-by-Step Guide)
 > **Bản quyền / Tác giả:** DEV by Hugo (telegram: @Hugo997911)  
-> **Chuyên mục:** AI AIM, Auto Recoil & Hỗ Trợ PUBG Tiện Lợi Không Cần Thiết Bị USB (PC HWID & MouseEvent Edition)
+> **Chuyên mục:** AI AIM, Auto Recoil & Hỗ Trợ Game FPS Tiện Lợi Không Cần Thiết Bị USB (PC HWID & MouseEvent Edition)
 
 ---
 
@@ -39,8 +39,8 @@
 
 ---
 
-## BƯỚC 4: Mở Game PUBG & Cài Đặt Chuẩn Trong Game (BẮT BUỘC)
-Để AI Vision nhận diện chuẩn xác 100% vũ khí/phụ kiện và quỹ đạo ghim tâm khớp tuyệt đối, bạn **bắt buộc** thiết lập trong game PUBG như sau:
+## BƯỚC 4: Mở Game & Cài Đặt Chuẩn Trong Game (BẮT BUỘC)
+Để AI Vision nhận diện chuẩn xác 100% vũ khí/phụ kiện và quỹ đạo ghim tâm khớp tuyệt đối, bạn **bắt buộc** thiết lập trong game như sau:
 
 ### 4.1. Ngôn Ngữ Game & Chế Độ Màn Hình
 - **Ngôn ngữ trong game (Language):** Chuyển sang **TIẾNG ANH (ENGLISH)** (`Settings -> Gameplay -> Language -> Language Selection -> English`).
@@ -135,12 +135,12 @@ Khi vào trận, bạn chỉ cần mở balo (**Phím Tab**) để AI tự độ
 | **NVIDIA 6GB VRAM** *(GTX 1660 Super/Ti, RTX 2060 6G, RTX 3060 Laptop)* | **NVIDIA CUDA Boost** | **`80 - 90 FPS`** |
 | **NVIDIA RTX 8GB - 24GB+ Đời Mới** *(RTX 3060 12G, RTX 4060/4070, RTX 50-series)* | **NVIDIA CUDA Boost** | **`105 - 120 FPS`** |
 
-### 7.3. Tối Ưu NVIDIA App & Windows Graphics Cho `HugoAIBasic.exe` và `PUBG (TslGame.exe)`
-1. Mở **NVIDIA App -> Graphics -> Program Settings -> Add a program** -> thêm cả **`HugoAIBasic.exe`** và **`TslGame.exe`**:
+### 7.3. Tối Ưu NVIDIA App & Windows Graphics Cho `HugoAIBasic.exe` và Game
+1. Mở **NVIDIA App -> Graphics -> Program Settings -> Add a program** -> thêm cả **`HugoAIBasic.exe`** và **file chạy chính của game**:
    - **Power Management Mode:** chọn **Prefer Maximum Performance**.
    - **CUDA - GPUs:** chọn **All** (hoặc tích chọn Card rời RTX/GTX).
    - **OpenGL Rendering GPU:** chọn đúng Card rời NVIDIA GeForce RTX/GTX.
-2. Mở **Windows Settings (`Win + I`) -> System -> Display -> Graphics** -> thêm **`HugoAIBasic.exe`** và **`TslGame.exe`** -> chọn **High Performance**.
+2. Mở **Windows Settings (`Win + I`) -> System -> Display -> Graphics** -> thêm **`HugoAIBasic.exe`** và **file chạy chính của game** -> chọn **High Performance**.
 
 #### Liên Hệ Hỗ Trợ & Nâng Cấp Bản Phần Cứng VIP (Hugo Device)
 - **Developer:** Hugo
