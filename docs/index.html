@@ -57,7 +57,14 @@
       padding: 2px 7px;
       border-radius: 6px;
       border: 1px solid rgba(16, 185, 129, 0.22);
+      white-space: nowrap;
+      display: inline-block;
+      line-height: 1.35;
     }
+    h1, h2, h3, .section-head p, .cta-banner p { text-wrap: balance; }
+    p, .faq-body { text-wrap: pretty; }
+    #gpu td:nth-child(2), #gpu td:nth-child(3) { white-space: nowrap; }
+    .sens-bar strong { white-space: nowrap; }
 
     .container { width: min(1160px, 100% - 36px); margin: 0 auto; }
 
@@ -94,6 +101,7 @@
     }
     .brand-text span { color: var(--accent); }
     .nav-links { display: flex; align-items: center; gap: 22px; font-size: 0.92rem; color: var(--muted); }
+    .nav-links a { white-space: nowrap; }
     .nav-links a:hover { color: var(--accent-hi); transition: color 0.18s; }
     .nav-actions { display: flex; align-items: center; gap: 10px; }
     .menu-btn {
@@ -108,7 +116,7 @@
     /* Buttons */
     .btn {
       display: inline-flex; align-items: center; justify-content: center; gap: 9px;
-      padding: 12px 22px; border-radius: 11px; font-weight: 700; font-size: 0.94rem;
+      padding: 12px 18px; border-radius: 11px; font-weight: 700; font-size: 0.94rem;
       border: 1px solid transparent; transition: transform 0.16s, box-shadow 0.2s, background 0.2s, border-color 0.2s;
       white-space: nowrap;
     }
@@ -141,7 +149,7 @@
       box-shadow: 0 0 10px var(--sky); animation: pulse 2s infinite;
     }
     @keyframes pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.55; transform: scale(0.85); } }
-    h1 { font-size: clamp(2.15rem, 4.2vw, 3.45rem); line-height: 1.12; font-weight: 800; letter-spacing: -0.025em; margin-bottom: 18px; }
+    h1 { font-size: clamp(2.0rem, 3.5vw, 3.0rem); line-height: 1.14; font-weight: 800; letter-spacing: -0.025em; margin-bottom: 18px; }
     .grad-text {
       background: linear-gradient(120deg, #6EE7B7 0%, #10B981 50%, #38BDF8 100%);
       -webkit-background-clip: text; background-clip: text; color: transparent;
@@ -401,7 +409,7 @@
               Tải <span class="js-zip-name">HugoAIBasic_v6.4.6.zip</span>
             </a>
             <a class="btn btn-ghost" href="https://t.me/Hugo997911" target="_blank" rel="noopener">
-              Nhận Key / Dùng thử qua Telegram
+              Nhận Key / Dùng thử Telegram
             </a>
           </div>
           <div class="release-meta">
@@ -525,7 +533,7 @@
             <div class="icon-box">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l7 4v6c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6l7-4z"/><path d="M9 12l2 2 4-4"/></svg>
             </div>
-            <h3>Dual GPU, Cloud Profile &amp; Auto-Update</h3>
+            <h3>Dual GPU, Cloud &amp; Auto&#8209;Update</h3>
             <p>Hỗ trợ cả <strong>DirectML</strong> và 1-click <strong>NVIDIA CUDA Boost</strong>, tự sao lưu cấu hình cá nhân trên Cloud và cập nhật phiên bản mới trực tiếp có xác minh Authenticode + RSA-2048.</p>
           </article>
         </div>
@@ -542,7 +550,7 @@
         <div class="rules-grid reveal">
           <div class="rule-item">
             <h3>1. Định danh theo PC HWID</h3>
-            <p>Mỗi mã Key áp dụng số lượng máy tính tối đa theo đúng gói đã đăng ký với Admin (<code>@Hugo997911</code>). Kích hoạt lại trên máy cũ đã gắn không mất thêm lượt.</p>
+            <p>Số máy tối đa áp dụng theo gói đăng ký với Admin (<code>@Hugo997911</code>); kích hoạt lại máy cũ không mất lượt.</p>
           </div>
           <div class="rule-item">
             <h3>2. Tính hạn từ lúc kích hoạt đầu tiên</h3>
@@ -643,11 +651,11 @@
           <div class="step-card reveal">
             <span class="step-num">BƯỚC 04</span>
             <h3>Thiết lập in-game</h3>
-            <p>Chuyển ngôn ngữ game sang <strong>English</strong>, hiển thị <strong>Borderless</strong> và đặt thông số chuột chuẩn bên dưới.</p>
+            <p>Chọn ngôn ngữ <strong>English</strong>, hiển thị <strong>Borderless</strong> và chỉnh độ nhạy theo chuẩn bên dưới.</p>
           </div>
         </div>
         <div class="sens-bar reveal">
-          <strong>Thông số chuột chuẩn trong game (Bắt buộc):</strong>
+          <strong>Chuẩn in-game:</strong>
           <div class="sens-chips">
             <span class="sens-chip">General: 30</span>
             <span class="sens-chip">Aim: 30</span>
