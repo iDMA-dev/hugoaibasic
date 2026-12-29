@@ -1,6 +1,18 @@
-# Hugo AI Basic v6.4.6 - Hướng Dẫn Cài Đặt & Sử Dụng Từng Bước (Step-by-Step Guide)
-> **Bản quyền / Tác giả:** DEV by Hugo (telegram: @Hugo997911)  
-> **Chuyên mục:** AI AIM, Auto Recoil & Hỗ Trợ Game FPS Tiện Lợi Không Cần Thiết Bị USB (PC HWID & MouseEvent Edition)
+<div align="center">
+
+# ⚡ Hugo AI Basic v6.4.6
+**Hệ thống AI Aim, Auto Recoil & Hỗ Trợ Game FPS — Không Cần Thiết Bị USB (PC HWID & MouseEvent)**
+
+[![Version](https://img.shields.io/badge/Version-v6.4.6-10B981?style=for-the-badge)](https://github.com/iDMA-dev/hugoaibasic/releases/latest)
+[![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-0EA5E9?style=for-the-badge)](#)
+[![Hardware](https://img.shields.io/badge/USB-Kh%C3%B4ng%20C%E1%BA%A7n%20USB-22C55E?style=for-the-badge)](#)
+[![Security](https://img.shields.io/badge/Signed-RSA--2048%20%2B%20Authenticode-6366F1?style=for-the-badge)](#)
+
+[**🌐 Mở Trang Giới Thiệu (Landing Page)**](https://idma-dev.github.io/hugoaibasic/) &nbsp;&bull;&nbsp; [**⬇️ Tải HugoAIBasic_v6.4.6.zip**](https://github.com/iDMA-dev/hugoaibasic/releases/download/V6.4.6/HugoAIBasic_v6.4.6.zip) &nbsp;&bull;&nbsp; [**💬 Nhận Key / Dùng Thử @Hugo997911**](https://t.me/Hugo997911) &nbsp;&bull;&nbsp; [**⭐ Nâng Cấp Bản Suite USB**](https://idma-dev.github.io/hugoai/)
+
+> **Bản quyền / Tác giả:** DEV by Hugo (telegram: @Hugo997911)
+
+</div>
 
 ---
 
