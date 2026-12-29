@@ -1,7 +1,7 @@
 <div align="center">
 
 # ⚡ Hugo AI Basic v6.4.6
-**Hệ thống AI Aim, Auto Recoil & Hỗ Trợ Game FPS — Không Cần Thiết Bị USB (PC HWID & MouseEvent)**
+**Hệ thống AI Aim, Auto Recoil & Hỗ Trợ Game FPS — Không Cần Thiết Bị USB (PC HWID)**
 
 [![Version](https://img.shields.io/badge/Version-v6.4.6-10B981?style=for-the-badge)](https://github.com/iDMA-dev/hugoaibasic/releases/latest)
 [![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011%20x64-0EA5E9?style=for-the-badge)](#)
@@ -19,7 +19,7 @@
 ## BƯỚC 1: Tải Về & Giải Nén Phần Mềm (`Không Cần Cắm USB`)
 1. **Yêu cầu hệ thống (System Requirements):**
    - **Hệ điều hành:** Windows 10 / Windows 11 (64-bit), máy tính có kết nối Internet ổn định.
-   - **Không cần thiết bị phần cứng rời:** Phiên bản **Hugo AI Basic** hoạt động 100% qua giao thức chuột chuẩn Windows (**MouseEvent**) và định danh phần cứng máy tính (**PC HWID**), mở lên kích hoạt Key là dùng ngay.
+   - **Không cần thiết bị phần cứng rời:** Phiên bản **Hugo AI Basic** hoạt động 100% qua phần mềm chuẩn Windows và định danh phần cứng máy tính (**PC HWID**), mở lên kích hoạt Key là dùng ngay.
    - **Zero Dependency:** Đã đóng gói sẵn toàn bộ thư viện `.NET 8` và lõi AI / Vision, **0% can thiệp bộ nhớ game**.
 2. **Giải nén phần mềm:**
    - Tải gói **`HugoAIBasic_v6.4.6.zip`** và giải nén ra một thư mục riêng (ví dụ: `Desktop\HugoAIBasic`). **Không chạy trực tiếp bên trong file nén `.zip`.**
@@ -87,7 +87,7 @@ Khi vào trận, bạn chỉ cần mở balo (**Phím Tab**) để AI tự độ
 | **Mũi tên Lên (Up)** | Tăng lực ghim dọc (Recoil Vertical +) khi bật Custom Recoil |
 | **Mũi tên Xuống (Down)** | Giảm lực ghim dọc (Recoil Vertical -) khi bật Custom Recoil |
 | **Mũi tên Trái / Phải** | Bù trừ độ giật ngang (Horizontal Recoil Bias Left/Right) |
-| **ALT + F9** | Làm mới bộ điều khiển MouseEvent Engine |
+| **ALT + F9** | Làm mới bộ điều khiển Recoil Engine |
 | **ALT + F10** | Nạp lại file cấu hình Hotkeys và Cloud Profile |
 | **F11** | Bật / Tắt thanh giao diện **In-Game HUD Overlay** |
 | **Shift + Esc** | Thoát nhanh khẩn cấp và đóng toàn bộ tiến trình ngầm (Panic Exit) |
@@ -96,7 +96,7 @@ Khi vào trận, bạn chỉ cần mở balo (**Phím Tab**) để AI tự độ
 
 ## BƯỚC 6: Hướng Dẫn Tinh Chỉnh Thông Số Nâng Cao & Danh Sách Vũ Khí Hỗ Trợ
 
-### 6.1. Các Thông Số Trong Hugo Recoil (Ghim Tâm Tự Động - MouseEvent 200-250Hz)
+### 6.1. Các Thông Số Trong Hugo Recoil (Ghim Tâm Tự Động - 200-250Hz)
 1. **Toggle Recoil (ALT + F12):** Bật/Tắt ghim tâm. Trên thanh HUD hiển thị đầy đủ tên súng, scope, phụ kiện, tư thế đứng/ngồi/nằm và huy hiệu **`AI AIM: ON`** (Xanh lá) / **`AI AIM: OFF`** (Đỏ) cố định rất dễ quan sát.
 2. **Recoil Multiplier (Hệ số lực ghim - Mặc định `1.00`):**
    - **Số lớn hơn (`> 1.0`, ví dụ `1.05 - 1.20`):** Ghim **MẠNH HƠN** (chỉnh tăng khi đạn bay lên trên đầu mục tiêu).
@@ -106,8 +106,8 @@ Khi vào trận, bạn chỉ cần mở balo (**Phím Tab**) để AI tự độ
 5. **Smart Auto Loot (Caps Lock) & Prone Macro (Phím V):** Hỗ trợ nhặt đồ siêu tốc và nằm bắn Drop Shot (Mặc định: OFF).
 6. **Tâm Ảo Thông Minh (Virtual Crosshair):** Tuỳ chọn 6 kiểu tâm (`Cross`, `Dot`, `Cross + Dot`, `Circle`, `Circle + Dot`, `T-Cross`), độ lớn (`4 - 40 px`), độ dày, màu sắc và chế độ ngắm (`Hold ADS` mặc định / `Toggle ADS`). Tâm ảo tự động chỉ hiện khi đang trong trận (kể cả khi chạy nhanh, thay đạn, đổi súng) và tự ẩn tức thì khi mở balo, đang ngắm hoặc đang bắn.
 
-### 6.2. Các Thông Số Trong Hugo AI (AI Aim Assist - Khóa Chuẩn Mouse Event)
-1. **Input Method (`Mouse Event`):** Đã được tối ưu và khóa cứng sẵn ở chế độ **Mouse Event** ổn định nhất, không cần cài driver phụ.
+### 6.2. Các Thông Số Trong Hugo AI (AI Aim Assist - Chế Độ Phần Mềm Mặc Định)
+1. **Input Method:** Đã được tối ưu và cố định sẵn ở chế độ phần mềm mặc định ổn định nhất, không cần cài driver phụ.
 2. **Sticky Aim & Sticky Aim Threshold (`0 - 100 px`, Khuyên dùng `40 - 60 px`):**
    - Khóa chặt mục tiêu đang bắn, chống nhảy tâm khi có nhiều địch đứng gần nhau.
 3. **Prediction Method - Hugo Zero-Lag Tracking (Khuyên dùng):**
