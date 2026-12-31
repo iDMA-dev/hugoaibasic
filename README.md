@@ -8,7 +8,7 @@
 [![Hardware](https://img.shields.io/badge/USB-Kh%C3%B4ng%20C%E1%BA%A7n%20USB-22C55E?style=for-the-badge)](#)
 [![Security](https://img.shields.io/badge/Signed-RSA--2048%20%2B%20Authenticode-6366F1?style=for-the-badge)](#)
 
-[**🌐 Mở Trang Giới Thiệu (Landing Page)**](https://idma-dev.github.io/hugoaibasic/) &nbsp;&bull;&nbsp; [**⬇️ Tải HugoAIBasic_v6.4.6.zip**](https://github.com/iDMA-dev/hugoaibasic/releases/download/V6.4.6/HugoAIBasic_v6.4.6.zip) &nbsp;&bull;&nbsp; [**🎁 Nhận Key Free 19 Ngày (@Hugo_AI_Basic_Bot)**](https://t.me/Hugo_AI_Basic_Bot) &nbsp;&bull;&nbsp; [**💬 Admin @Hugo997911**](https://t.me/Hugo997911) &nbsp;&bull;&nbsp; [**⭐ Nâng Cấp Bản Suite USB**](https://idma-dev.github.io/hugoai/)
+[**🌐 Mở Trang Giới Thiệu (Landing Page)**](https://idma-dev.github.io/hugoaibasic/) &nbsp;&bull;&nbsp; [**⬇️ Tải HugoAIBasic_v6.4.6.zip**](https://github.com/iDMA-dev/hugoaibasic/releases/download/V6.4.6/HugoAIBasic_v6.4.6.zip) &nbsp;&bull;&nbsp; [**🎁 Nhận Key Free (@Hugo_AI_Basic_Bot)**](https://t.me/Hugo_AI_Basic_Bot) &nbsp;&bull;&nbsp; [**💬 Admin @Hugo997911**](https://t.me/Hugo997911) &nbsp;&bull;&nbsp; [**⭐ Nâng Cấp Bản Suite USB**](https://idma-dev.github.io/hugoai/)
 
 > **Bản quyền / Tác giả:** DEV by Hugo (telegram: @Hugo997911)
 
@@ -40,13 +40,13 @@
 1. Mở file **`HugoAIBasic.exe`** (ứng dụng tự động yêu cầu quyền **Administrator** và tự nhận diện mã máy **PC HWID** dạng `HGBS-XXXX-XXXX-XXXX`).
 2. Kích hoạt bản quyền trực tuyến (**Key Hugo Basic**):
    - Tại màn hình chờ hoặc chuyển đến thẻ **License** trong ứng dụng.
-   - Dán mã **Key Basic chính thức (`HGBASIC-XXXX-XXXX-XXXX`)** nhận từ Admin (`@Hugo997911`) hoặc **Key Dùng Thử 19 Ngày (`HGBASIC-TRXX-XXXX-XXXX`)** nhận tự động 24/7 tại Bot Telegram [`@Hugo_AI_Basic_Bot`](https://t.me/Hugo_AI_Basic_Bot) (không bắt buộc vào nhóm) vào ô nhập mã và bấm **Kích hoạt**.
+   - Dán mã **Key Basic chính thức (`HGBASIC-XXXX-XXXX-XXXX`)** nhận từ Admin (`@Hugo997911`) hoặc **Key Free (`HGBASIC-TRXX-XXXX-XXXX`)** nhận tự động 24/7 tại Bot Telegram [`@Hugo_AI_Basic_Bot`](https://t.me/Hugo_AI_Basic_Bot) (không bắt buộc vào nhóm) vào ô nhập mã và bấm **Kích hoạt**.
    - **1 Key mở khóa trọn bộ cả 2 tính năng:** **Auto Recoil + AI Aim Assist**.
 3. **Các quy tắc quan trọng của Key Hugo Basic:**
    - **Định danh theo máy tính (`PC HWID`):** Số lượng máy tính cho phép kích hoạt trên mỗi mã Key được áp dụng theo đúng gói đăng ký với Admin (`@Hugo997911`); kích hoạt lại trên máy tính cũ đã gắn sẽ không mất thêm lượt.
    - **Cách tính hạn dùng:** Thời hạn Key bắt đầu đếm từ thời điểm kích hoạt thành công lần đầu tiên.
    - **Không cộng dồn thời hạn:** Khi nhập một mã Key mới trên máy đang còn hạn, hệ thống sẽ **cập nhật thay thế sang thời hạn của Key mới tính từ ngày kích hoạt** (không cộng dồn ngày cũ).
-   - **Key Dùng Thử (Trial - 1 lần duy nhất / 1 máy):** Mỗi máy tính chỉ được kích hoạt Key dùng thử **duy nhất 01 lần**. Sau khi hết hạn dùng thử, vui lòng sử dụng Key Basic chính thức (`HGBASIC-...`).
+   - **Key Free (1 lần duy nhất / 1 máy):** Mỗi máy tính chỉ được kích hoạt Key Free **duy nhất 01 lần**. Sau khi hết hạn Key Free, vui lòng sử dụng Key Basic chính thức (`HGBASIC-...`).
    - **Tách biệt dòng sản phẩm:** Key của bản USB (*Hugo AI Suite*) và Key của bản *Hugo AI Basic* hoạt động độc lập, không dùng chéo sang nhau.
 
 ---
